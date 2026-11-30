@@ -1,4 +1,4 @@
-import{s as g,z as v}from"./index-CGIOr723.js";const d=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"),h=t=>t.replace(/\s+/g," ").trim();function f(t){const e={};for(const[n,s]of Object.entries(t))e[n]=g(s);return v(e,{level:6})}const w=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+import{s as g,z as v}from"./index-CKaMOFH-.js";const d=t=>t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"),h=t=>t.replace(/\s+/g," ").trim();function f(t){const e={};for(const[n,s]of Object.entries(t))e[n]=g(s);return v(e,{level:6})}const w=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
 <Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
 <Default Extension="xml" ContentType="application/xml"/>
